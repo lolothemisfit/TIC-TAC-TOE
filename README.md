@@ -44,4 +44,3 @@ This project helped me strengthen my understanding of:
 ## Author
 
 Lelona Ntshiba
-# TIC-TAC-TOE
